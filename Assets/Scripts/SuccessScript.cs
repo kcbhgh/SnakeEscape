@@ -5,27 +5,37 @@ using System.Collections;
 public class SuccessScript : MonoBehaviour
 {
     public PlayerRespawn playerRespawnScript;
-    public TMP_Text SuccessText;
+    public GameObject SuccessCanvas;
+    public GameObject PlayerCanvas;
+
+
+    public void SetupGoal(PlayerRespawn respawn, GameObject Success, GameObject Player)
+    {
+        playerRespawnScript = respawn;
+        SuccessCanvas = Success;
+        PlayerCanvas = Player;
+    }
     void OnCollisionEnter(Collision collision)
     {
         
         if (collision.gameObject.CompareTag("Player"))
         {
             Debug.Log("You Win");
-            if (playerRespawnScript != null)
-            {
-                playerRespawnScript.Respawn();
-            }
-            SuccessText.text = " You Win! ";
-            StartCoroutine(HideTextAfterDelay(3f));
+            PlayerCanvas.SetActive(false);
+            SuccessCanvas.SetActive(true);
+            //if (playerRespawnScript != null)
+            //{
+            //    StartCoroutine(RespawnDelay(3f));
+            //}
+            
+            
         }
     }
-    private IEnumerator HideTextAfterDelay(float delay)
+    private IEnumerator RespawnDelay(float delay)
     {
         // Wait for the specified number of seconds
         yield return new WaitForSeconds(delay);
 
-        // Clear the text
-        SuccessText.text = "";
+        playerRespawnScript.Respawn();
     }
 }

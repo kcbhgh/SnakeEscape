@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2598992013393133053}
   - component: {fileID: 182919965060984653}
   - component: {fileID: 2070655832288642301}
+  - component: {fileID: -373953975168850847}
   m_Layer: 0
   m_Name: Snake
   m_TagString: Untagged
@@ -129,3 +130,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovingHazard
   speed: 6
   distance: 20
+--- !u!114 &-373953975168850847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5010346310763273549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c4a754e24b8e6e499fa9a44b35711e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HazardCollide
