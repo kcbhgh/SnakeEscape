@@ -29,18 +29,33 @@ public class ToggleStriking : MonoBehaviour
         StartCoroutine(ToggleRoutine());
     }
 
+    //private IEnumerator ToggleRoutine()
+    //{
+    //    if (randomizeOnStart)
+    //    {
+    //        yield return new WaitForSeconds(Random.Range(0f, maxStartDelay));
+    //    }
+
+    //    WaitForSeconds pulse = new WaitForSeconds(0.1f);
+
+    //    while (true)
+    //    {
+    //        // Randomize the wait on every loop so they never sync back up
+    //        float waitTime = Random.Range(minInterval, maxInterval);
+    //        yield return new WaitForSeconds(waitTime);
+
+    //        animator.SetBool(strikingHash, true);
+    //        yield return pulse;
+    //        animator.SetBool(strikingHash, false);
+    //    }
+    //}
     private IEnumerator ToggleRoutine()
     {
-        if (randomizeOnStart)
-        {
-            yield return new WaitForSeconds(Random.Range(0f, maxStartDelay));
-        }
-
         WaitForSeconds pulse = new WaitForSeconds(0.1f);
 
         while (true)
         {
-            // Randomize the wait on every loop so they never sync back up
+            // This already desyncs them before the very first strike
             float waitTime = Random.Range(minInterval, maxInterval);
             yield return new WaitForSeconds(waitTime);
 
@@ -49,4 +64,5 @@ public class ToggleStriking : MonoBehaviour
             animator.SetBool(strikingHash, false);
         }
     }
+
 }
