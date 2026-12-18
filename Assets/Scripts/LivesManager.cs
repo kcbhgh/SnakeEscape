@@ -39,6 +39,23 @@ public class LivesManager : MonoBehaviour
         }
         
     }
+
+    public void Fall()
+    {
+        lives = 0;
+        Debug.Log("Game Over");
+        PlayerCanvas.SetActive(false);
+        // You can trigger your game over logic here
+        if (playerRespawnScript != null)
+        {
+            playerRespawnScript.Respawn();
+            lives = 3;
+            FailCanvas.SetActive(true);
+
+
+            UpdateLivesUI();
+        }
+    }
    
     void UpdateLivesUI()
     {
