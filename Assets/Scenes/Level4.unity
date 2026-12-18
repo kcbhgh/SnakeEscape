@@ -846,7 +846,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1174155084045105332, guid: 1c2dfd34b21c6364387e8f3bdecb18d4, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2771064357736013124, guid: 1c2dfd34b21c6364387e8f3bdecb18d4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -1059,6 +1059,10 @@ PrefabInstance:
     - target: {fileID: 4795743687448298636, guid: 1c2dfd34b21c6364387e8f3bdecb18d4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
       value: PauseScript, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795743687448298636, guid: 1c2dfd34b21c6364387e8f3bdecb18d4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4795743687448298636, guid: 1c2dfd34b21c6364387e8f3bdecb18d4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -2003,7 +2007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3927762164578231905, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3477.0022
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3927762164578231905, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2023,11 +2027,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3927762164578231905, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 10644.32
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3927762164578231905, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -0.00002
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3927762164578231905, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2044,6 +2048,10 @@ PrefabInstance:
     - target: {fileID: 4732036233322306822, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_Name
       value: PauseMenuCanvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 4732036233322306822, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6014532681313933077, guid: b2dba984de42e1d458d4c17ac344d0bb, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
